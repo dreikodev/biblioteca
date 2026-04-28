@@ -1,0 +1,112 @@
+/* base */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+}
+
+/* topbar admin */
+.topbar {
+  background: linear-gradient(135deg, #1f1f2e, #2a5298);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* botón salir */
+.logout {
+  background: #ff3b3b;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.logout:hover {
+  background: #c70000;
+}
+
+/* contenedor */
+.container {
+  padding: 20px;
+}
+
+/* formulario admin */
+.form {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  flex: 1;
+  min-width: 150px;
+}
+
+/* botón agregar */
+.form button {
+  padding: 10px 15px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #1e3c72;
+}
+
+/* grid libros */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+/* card libro */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* botón eliminar */
+.card button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ff3b3b;
+  color: white;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #c70000;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+}

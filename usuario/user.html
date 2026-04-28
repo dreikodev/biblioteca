@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Biblioteca - Usuario</title>
+  <link rel="stylesheet" href="user.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <header class="topbar">
+    <h2>📚 Biblioteca</h2>
+    <a href="../index.html" class="logout">Salir</a>
+  </header>
+
+  <div class="container">
+
+    <!-- SECCIÓN DESTACADOS -->
+    <section>
+      <h3>⭐ Libros destacados</h3>
+
+      <div class="grid">
+
+        <!-- LIBRO 1 -->
+        <div class="card">
+          <img src="../img/carmelo.png" alt="Carmelo">
+          <h4>Caballero Carmelo</h4>
+          <button onclick="reservar(this)">Reservar</button>
+        </div>
+
+        <!-- LIBRO 2 -->
+        <div class="card">
+          <img src="../img/gallinazos.png" alt="Gallinazos">
+          <h4>Gallinazos sin plumas</h4>
+          <button onclick="reservar(this)">Reservar</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN FANTASÍA -->
+    <section>
+      <h3>🧙 Fantasía</h3>
+
+      <div class="grid">
+
+        <div class="card">
+          <img src="../img/fantasia.png" alt="fantasia">
+          <h4>La Piedra Filosofal</h4>
+          <button onclick="reservar(this)">Reservar</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN TERROR -->
+    <section>
+      <h3>👻 Terror</h3>
+
+      <div class="grid">
+
+        <div class="card">
+          <img src="../img/terror.png" alt="terror">
+          <h4>Tokyo Ghoul</h4>
+          <button onclick="reservar(this)">Reservar</button>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <script src="user.js"></script>
+</body>
+</html>
