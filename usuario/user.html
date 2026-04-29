@@ -7,7 +7,6 @@
 </head>
 <body>
 
-  <!-- BARRA SUPERIOR -->
   <header class="topbar">
     <h2>📚 Biblioteca</h2>
     <a href="../index.html" class="logout">Salir</a>
@@ -15,30 +14,37 @@
 
   <div class="container">
 
-    <!-- SECCIÓN DESTACADOS -->
+    <!-- DESTACADOS -->
     <section>
       <h3>⭐ Libros destacados</h3>
 
       <div class="grid">
 
-        <!-- LIBRO 1 -->
         <div class="card">
           <img src="../img/carmelo.png" alt="Carmelo">
           <h4>Caballero Carmelo</h4>
+          <p class="estado disponible">Disponible</p>
           <button onclick="reservar(this)">Reservar</button>
         </div>
 
-        <!-- LIBRO 2 -->
         <div class="card">
           <img src="../img/gallinazos.png" alt="Gallinazos">
           <h4>Gallinazos sin plumas</h4>
+          <p class="estado disponible">Disponible</p>
           <button onclick="reservar(this)">Reservar</button>
+        </div>
+
+        <div class="card">
+          <img src="../img/principito.png" alt="Principito">
+          <h4>El Principito</h4>
+          <p class="estado no">No disponible</p>
+          <button disabled>Ocupado</button>
         </div>
 
       </div>
     </section>
 
-    <!-- SECCIÓN FANTASÍA -->
+    <!-- FANTASÍA -->
     <section>
       <h3>🧙 Fantasía</h3>
 
@@ -47,13 +53,28 @@
         <div class="card">
           <img src="../img/fantasia.png" alt="fantasia">
           <h4>La Piedra Filosofal</h4>
+          <p class="estado disponible">Disponible</p>
           <button onclick="reservar(this)">Reservar</button>
+        </div>
+
+        <div class="card">
+          <img src="../img/azkaban.png" alt="fantasia">
+          <h4>El Prisionero de Azkaban</h4>
+          <p class="estado disponible">Disponible</p>
+          <button onclick="reservar(this)">Reservar</button>
+        </div>
+
+        <div class="card">
+          <img src="../img/anillos.png" alt="anillos">
+          <h4>El Señor de los Anillos</h4>
+          <p class="estado no">No disponible</p>
+          <button disabled>Ocupado</button>
         </div>
 
       </div>
     </section>
 
-    <!-- SECCIÓN TERROR -->
+    <!-- TERROR -->
     <section>
       <h3>👻 Terror</h3>
 
@@ -62,7 +83,22 @@
         <div class="card">
           <img src="../img/terror.png" alt="terror">
           <h4>Tokyo Ghoul</h4>
+          <p class="estado disponible">Disponible</p>
           <button onclick="reservar(this)">Reservar</button>
+        </div>
+
+        <div class="card">
+          <img src="../img/note.png" alt="note">
+          <h4>Death Note</h4>
+          <p class="estado disponible">Disponible</p>
+          <button onclick="reservar(this)">Reservar</button>
+        </div>
+
+        <div class="card">
+          <img src="../img/dracula.png" alt="dracula">
+          <h4>Drácula</h4>
+          <p class="estado no">No disponible</p>
+          <button disabled>Ocupado</button>
         </div>
 
       </div>

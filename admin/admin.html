@@ -20,7 +20,7 @@
       <input type="text" id="titulo" placeholder="Título">
       <input type="text" id="autor" placeholder="Autor">
       <input type="text" id="genero" placeholder="Género">
-
+      <input type="text" id="imagen" placeholder="Ruta imagen (ej: ../img/libro.png)">
       <button onclick="agregarLibro()">Agregar</button>
     </div>
 
@@ -32,6 +32,7 @@
         <h4>Harry Potter</h4>
         <p>Autor: J.K Rowling</p>
         <img src="../img/fantasia.png" alt="fantasia">
+        <button onclick="editar(this)">Editar</button>
         <button onclick="eliminar(this)">Eliminar</button>
       </div>
 
@@ -39,6 +40,7 @@
         <h4>Death Note</h4>
         <p>Autor: Ohba</p>
         <img src="../img/note.png" alt="note">
+        <button onclick="editar(this)">Editar</button>
         <button onclick="eliminar(this)">Eliminar</button>
       </div>
 
